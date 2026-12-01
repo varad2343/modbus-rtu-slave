@@ -1,5 +1,7 @@
 # modbus-rtu-slave
 
+![modbus-rtu-slave technical overview](docs/figure.jpg)
+
 A portable Modbus RTU slave (server) written in C11, with a small hardware
 abstraction layer, an RTU framing state machine driven by inter-character
 timing, and a host test suite that runs on any PC with GCC.
